@@ -1,6 +1,6 @@
 <!-- markdownlint-disable -->
 
-<a href="../huspacy#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/huspacy/huspacy/blob/master/huspacy#L0"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 # <kbd>module</kbd> `huspacy`
 
@@ -10,7 +10,7 @@
 
 ---
 
-<a href="../huspacy/download#L15"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/huspacy/huspacy/blob/master/huspacy/download#L15"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `download`
 
@@ -18,36 +18,35 @@
 download(model_name: str = 'hu_core_news_lg', version: str = 'main') → None
 ```
 
-Downloads a HuSpaCy model 
+Downloads a HuSpaCy model. 
+
+
 
 **Args:**
  
  - <b>`model_name`</b> (str):  model name 
  - <b>`version`</b> (str):  model version 
 
-
-
-**Returns:**
- 
+Returns: None 
 
 
 ---
 
-<a href="../huspacy/load#L31"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="https://github.com/huspacy/huspacy/blob/master/huspacy/load#L31"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `load`
 
 ```python
 load(
-    name: Union[str, Path] = 'hu_core_news_lg',
-    vocab: Union[Vocab, bool] = True,
+    name: Union[str, pathlib.Path] = 'hu_core_news_lg',
+    vocab: Union[spacy.vocab.Vocab, bool] = True,
     disable: Iterable[str] = [],
     exclude: Iterable[str] = [],
-    config: Union[Dict[str, Any], Config] = {}
+    config: Union[Dict[str, Any], thinc.config.Config] = {}
 ) → Language
 ```
 
-Load a HuSpaCy model 
+Loads a HuSpaCy model. 
 
 
 
@@ -66,8 +65,3 @@ Load a HuSpaCy model
  - <b>`Language`</b>:  The loaded nlp object 
 
 
-
-
----
-
-_This file was automatically generated via [lazydocs](https://github.com/ml-tooling/lazydocs)._
